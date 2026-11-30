@@ -1,0 +1,280 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>12 月 1 日，生日快樂</title><meta property="og:title" content="12 月 1 日，生日快樂"><meta property="og:description" content="把第一步走出去，讓好奇心帶你多看一點世界。"><meta property="og:image" content="hero.png"><style>
+:root {
+  color-scheme: light;
+  --ground: #e9e8df;
+  --paper: #fffdf7;
+  --pale: #f2efe4;
+  --ink: #1d3128;
+  --secondary: #4e5e54;
+  --forest: #163a30;
+  --accent: #8a4526;
+  --line: #d5d8ca;
+  --serif: "Noto Serif TC", "Noto Serif CJK TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --sans: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-family: var(--sans);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ground); color: var(--ink); line-height: 1.7; }
+a { color: inherit; }
+button, textarea { font: inherit; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, .section .question-text { font-family: var(--serif); }
+h1 { font-size: clamp(2.8rem, 6.2vw, 5rem); line-height: 1.13; letter-spacing: -.055em; }
+h2 { font-size: clamp(1.65rem, 3.5vw, 2.6rem); line-height: 1.25; letter-spacing: -.025em; }
+:focus-visible { outline: 3px solid #a4552b; outline-offset: 4px; }
+.site-header, .page, .site-footer { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+.site-header {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  min-height: 68px; color: var(--forest);
+}
+.brand { display: inline-flex; align-items: center; gap: .85rem; font-weight: 800; }
+.brand span { border-inline-start: 1px solid #a8b1a1; padding-inline-start: .85rem; font-size: .875rem; font-weight: 500; }
+.site-header a { font-weight: 700; font-size: .94rem; text-underline-offset: .28em; }
+.page { display: grid; gap: 18px; }
+.hero {
+  display: grid; grid-template-columns: 1.12fr 1fr;
+  border: 1px solid #cbd1c1; border-radius: 24px; overflow: hidden;
+  background: var(--paper); box-shadow: 0 16px 50px #23372d10;
+}
+.hero-copy { padding: clamp(32px, 4.6vw, 64px); }
+.hero-date, .section-label { color: var(--accent); font-size: .94rem; font-weight: 750; letter-spacing: .05em; }
+.hero-date { margin-bottom: 17px; }
+.hero-quote { text-wrap: balance; margin: 22px 0 0; max-width: 23em; font-family: var(--serif); font-weight: 700; color: #365246; font-size: clamp(1.15rem, 2.25vw, 1.5rem); }
+.number-tag { display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 20px 0 0; font-size: .91rem; font-weight: 650; }
+.number-tag span { display: inline-flex; align-items: center; padding: 4px 10px; border: 1px solid #d7ded0; border-radius: 5px; background: #edf0e7; }
+.hero-visual { overflow: hidden; position: relative; min-height: 390px; background: #a6a49a; isolation: isolate; }
+.hero-camera { position: absolute; inset-inline-end: 0; top: 50%; transform: translateY(-50%); width: 154%; aspect-ratio: 4 / 5; }
+.hero-image { width: 100%; height: 100%; object-fit: cover; display: block; }
+.blackboard {
+  position: absolute; display: grid; place-items: center; text-align: center;
+  inset-inline-start: var(--board-left); inset-block-start: var(--board-top);
+  width: var(--board-width); height: var(--board-height);
+  color: #fbf5df; text-shadow: 0 1px 3px #1119;
+  font: 700 clamp(1rem, 2.35vw, 2.05rem)/1.5 var(--serif);
+}
+.hero-visual::after { content: ""; position: absolute; inset: 0; box-shadow: inset 1px 0 #39483929; pointer-events: none; }
+
+.section { padding: clamp(22px, 4vw, 43px); border: 1px solid var(--line); border-radius: 21px; background: var(--paper); }
+.annual-grid { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 18px 37px; }
+.section-label { margin-bottom: 8px; }
+.annual { margin-top: 14px; max-width: 36em; }
+.keywords { margin-top: 14px; font-size: .91rem; color: var(--secondary); }
+.keywords span { display: block; }
+.annual-box { background: var(--pale); border-inline-start: 3px solid #91512d; padding: 19px 22px; border-radius: 0 9px 9px 0; }
+.annual-box strong { display: block; font-size: .91rem; color: var(--accent); margin-bottom: 7px; }
+.annual-question { font-family: var(--serif); font-weight: 700; font-size: 1.12rem; }
+.dj-intro { margin-top: 10px; color: var(--secondary); }
+.mode-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-top: 22px; }
+.mode {
+  min-height: 76px; padding: 12px 16px; width: 100%; text-align: left; cursor: pointer;
+  border: 1px solid #cfd5c6; border-radius: 10px; background: #fbfaf4; color: var(--forest);
+  touch-action: manipulation;
+}
+.mode:hover { border-color: #476a50; background: #eef0e5; }
+.mode[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: #fffcf0; }
+.mode strong { display: block; line-height: 1.45; }
+.mode span { display: block; margin-top: 4px; font-size: .90rem; color: var(--secondary); }
+.mode[aria-pressed="true"] span { color: #d9e2d7; }
+
+.now-playing { display: grid; grid-template-columns: 1fr 1fr; border-radius: 13px; overflow: hidden; margin-top: 15px; border: 1px solid #d7d9ce; }
+.reflection, .track { padding: clamp(19px, 3vw, 27px); }
+.reflection { background: #edf0e7; }
+.track { background: #f4ebdf; }
+.reflection-label, .playing-label { display: block; font-size: .88rem; font-weight: 750; color: var(--accent); }
+.now-playing h3 { font-size: clamp(1.21rem, 2.5vw, 1.55rem); line-height: 1.47; margin: 8px 0 10px; }
+.now-playing p { color: #304637; }
+.mode-blessing { margin-top: 12px; padding-top: 12px; border-top: 1px solid #d6cdbd; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.action {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 45px; padding: 7px 14px;
+  border: 1px solid transparent; border-radius: 8px; background: var(--forest);
+  color: #fffdf4; text-decoration: none; font-weight: 750; cursor: pointer;
+}
+.action:hover { background: #254e42; }
+.action.secondary { border-color: #9eaa97; background: var(--paper); color: var(--forest); }
+.action.secondary:hover { background: #ecefe4; }
+.status { margin-top: 8px; font-size: .9rem; }
+.status:empty { display: none; }
+
+.playlist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; margin: 18px 0 0; list-style: none; gap: 9px; }
+.song-link {
+  display: flex; align-items: center; justify-content: space-between; gap: .65rem; height: 100%;
+  padding: 12px 15px; border: 1px solid #dbddcf; border-radius: 9px;
+  background: #fbfaf4; text-decoration: none;
+}
+.song-link:hover { border-color: #4d6b55; background: #eef1e7; }
+.song-link strong { display: block; line-height: 1.55; }
+.song-link small { display: block; margin-top: 2px; color: var(--secondary); font-size: .88rem; line-height: 1.5; }
+.song-link .search { flex: 0 0 auto; font-size: .85rem; color: #315642; text-decoration: underline; text-underline-offset: .23em; }
+.closing {
+  display: flex; align-items: center; justify-content: space-between; gap: 15px 28px;
+  padding: clamp(22px, 4vw, 36px) clamp(20px, 4vw, 43px); border-radius: 19px;
+  background: var(--forest); color: #fffcef;
+}
+.closing p { font-family: var(--serif); line-height: 1.75; font-size: 1.1rem; }
+.closing a { flex-shrink: 0; }
+.site-footer { padding-block: 24px 28px; text-align: center; color: var(--secondary); font-size: .88rem; }
+dialog { color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 14px; width: min(28rem, calc(100% - 32px)); padding: 20px; }
+dialog::backdrop { background: #14241ee0; }
+dialog label { display: block; font-weight: 700; margin-bottom: 8px; }
+dialog textarea { width: 100%; min-height: 7em; color: var(--ink); border: 1px solid #83937f; border-radius: 6px; padding: 9px; resize: vertical; }
+dialog form { margin-top: 8px; }
+noscript { display: block; margin-top: 14px; }
+@media (max-width: 800px) {
+  .site-header, .page, .site-footer { width: calc(100% - 36px); }
+  .hero-copy { padding: 31px 23px 34px; }
+  .hero-visual { min-height: 340px; }
+  .hero-camera { width: 171%; }
+}
+@media (max-width: 620px) {
+  .site-header { min-height: 57px; }
+  .site-header, .page, .site-footer { width: calc(100% - 28px); }
+  .brand { gap: .5rem; }
+  .brand span { padding-inline-start: .5rem; }
+  .hero { grid-template-columns: 1fr; border-radius: 17px; }
+  .hero-copy { padding: 25px 23px 28px; }
+  h1 { font-size: clamp(2.55rem, 12vw, 3.65rem); }
+  .hero-date { margin-bottom: 9px; }
+  .hero-quote { margin-top: 15px; }
+  .number-tag { margin-top: 14px; gap: 5px; }
+  .hero-visual { min-height: 0; aspect-ratio: 1.29; }
+  .hero-camera { width: 140%; top: 44%; }
+  .blackboard { font-size: clamp(1rem, 5vw, 1.85rem); }
+  .annual-grid, .now-playing, .playlist { grid-template-columns: 1fr; }
+  .mode-grid { gap: 6px; }
+  .mode { min-height: 58px; padding: 8px; }
+  .mode span { display: none; }
+  .closing { align-items: flex-start; flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.number-tag span:nth-child(2) { padding-inline: 0; border: 0; background: transparent; color: #4e5e54; }
+.hero-camera { --board-left: 49.5000%; --board-top: 27.5000%; --board-width: 41.0000%; --board-height: 29.0000%; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">阿福教練<span>生日能量 DJ</span></div>
+  <a href="#dj">選一首歌</a>
+</header>
+<main class="page">
+  <section class="hero" aria-labelledby="birthday">
+    <div class="hero-copy">
+      <p class="hero-date">自主開創 × 自由探索</p>
+      <h1 id="birthday">12 月 1 日<br>生日快樂</h1>
+      <p class="hero-quote">把第一步走出去，讓好奇心帶你多看一點世界。</p>
+      <p class="number-tag" aria-label="生日數 1（內1 外0 合1） × 2026 流年 5"><span aria-hidden="true">生日數 1（內1 外0 合1）</span> <span aria-hidden="true">×</span> <span aria-hidden="true">2026 流年 5</span></p>
+    </div>
+    <figure class="hero-visual">
+      <div class="hero-camera">
+        <img class="hero-image" src="hero.png" width="1200" height="1500" alt="十二月清晨的玄關木桌，門外透進冷色晨光。右側的保溫瓶、空白手帳和檜木小黑板，陪你預備一趟短短的出門散步。">
+        <div class="blackboard"><p>走一條<br>沒走過的路。</p></div>
+      </div>
+    </figure>
+  </section>
+  <section class="section annual-grid" aria-labelledby="annual">
+    <div>
+      <h2 id="annual">年度提醒</h2>
+      <p class="annual">你可以把想法變成第一步。今年，留一點空間給沒試過的事。先選一件做得到的小事，做過了再決定要不要走得更遠。</p>
+      <p class="keywords"><span>生日數 1　自主・開創・行動</span><span>流年 5　自由・探索・彈性</span></p>
+    </div>
+    <div class="annual-box">
+      <strong>給自己的一個問題</strong>
+      <p class="annual-question">如果能留半天給自己，今年我最想從哪一件新鮮事開始？</p>
+    </div>
+  </section>
+  <section id="dj" class="section" aria-labelledby="dj-title">
+    <h2 id="dj-title">選一首陪伴現在的你</h2>
+    <p class="dj-intro">選一種心情，看看今天的提問、歌曲與生日祝福。</p>
+    <div class="mode-grid" role="group" aria-label="你的心情"><button type="button" class="mode" data-mode="curious" aria-pressed="true"><strong>想試點新的</strong><span>給日常一點新鮮感</span></button>
+<button type="button" class="mode" data-mode="own-pace" aria-pressed="false"><strong>想照自己的步調</strong><span>把時間留給想做的事</span></button>
+<button type="button" class="mode" data-mode="grounded" aria-pressed="false"><strong>想回到初心</strong><span>想起出發時喜歡什麼</span></button></div>
+    <div class="now-playing">
+      <div class="reflection" aria-live="polite">
+        <span class="reflection-label">今日提問</span>
+        <h3 class="question-text" id="question"></h3>
+        <p id="guidance"></p>
+      </div>
+      <div class="track">
+        <span class="playing-label">為你選的歌</span>
+        <h3 id="song"></h3>
+        <p id="reason"></p>
+        <p class="mode-blessing" id="mode-blessing"></p>
+        <div class="actions">
+          <a id="play" class="action" target="_blank" rel="noopener noreferrer">到 YouTube 找這首歌</a>
+          <button type="button" id="copy" class="action secondary">複製祝福</button>
+        </div>
+        <p id="copy-status" class="status" role="status"></p>
+      </div>
+    </div>
+    <noscript>開啟 JavaScript 即可切換心情和複製祝福。你也可以直接打開下方的歌單。</noscript>
+  </section>
+  <section class="section" aria-labelledby="playlist">
+    <h2 id="playlist">流年 5 歌單</h2>
+    <ul class="playlist"><li><a class="song-link" href="https://www.youtube.com/results?search_query=%E5%BC%B5%E9%9C%87%E5%B6%BD+%E8%87%AA%E7%94%B1+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈自由〉／張震嶽</strong><small>主題開場・直接呼應自由與選擇，激勵大膽做出突破決定</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E4%BA%94%E6%9C%88%E5%A4%A9+%E9%9B%A2%E9%96%8B%E5%9C%B0%E7%90%83%E8%A1%A8%E9%9D%A2+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈離開地球表面〉／五月天</strong><small>高能量帶動・以跳躍感拉高冒險熱情，打破沉悶框架</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E7%9B%A7%E5%BB%A3%E4%BB%B2+100%E7%A8%AE%E7%94%9F%E6%B4%BB+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈100種生活〉／盧廣仲</strong><small>探索想像・思考人生的多種可能，放大心靈好奇心</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E4%BC%8D%E4%BD%B0+%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E8%8A%B1%E6%9C%B5+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈你是我的花朵〉／伍佰</strong><small>社交歡唱・熱情互動節奏，放大親和力與共鳴感染力</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E8%98%87%E6%89%93%E7%B6%A0+%E7%8B%82%E7%86%B1+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈狂熱〉／蘇打綠</strong><small>勇敢嘗試・將探索冒險導入熱情投入，享受全心投入的快感</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E6%BD%98%E7%91%8B%E6%9F%8F+%E5%BF%AB%E6%A8%82%E5%B4%87%E6%8B%9C+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈快樂崇拜〉／潘瑋柏</strong><small>節奏互動・輕鬆歡快的社交節奏，大膽表達自我與釋放活力</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E5%91%A8%E6%9D%B0%E5%80%AB+%E7%A8%BB%E9%A6%99+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈稻香〉／周杰倫</strong><small>回到核心・提醒在自由探索之際，依然看見最純粹重要的初心</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li>
+<li><a class="song-link" href="https://www.youtube.com/results?search_query=%E5%BC%B5%E9%9B%A8%E7%94%9F+%E6%88%91%E7%9A%84%E6%9C%AA%E4%BE%86%E4%B8%8D%E6%98%AF%E5%A4%A2+%E5%AE%98%E6%96%B9+MV" target="_blank" rel="noopener noreferrer"><span><strong>〈我的未來不是夢〉／張雨生</strong><small>承諾收束・把探索體驗轉化為前進動力，堅定邁向精彩未來</small></span><span class="search" aria-hidden="true">找這首歌</span></a></li></ul>
+  </section>
+  <section class="closing" aria-label="生日祝福">
+    <p>願你照自己的步調出發，也常常遇見那些讓你忍不住停下來多看一眼的風景。生日快樂！</p>
+    <a class="action secondary" href="birthday-card.png" download="2026-12-01-生日賀卡.png">下載生日賀卡</a>
+  </section>
+</main>
+<footer class="site-footer">阿福教練 LIFE NUMEROLOGY COACH</footer>
+<dialog id="copy-dialog" aria-labelledby="copy-label">
+  <label id="copy-label" for="copy-text">請複製這段生日祝福</label>
+  <textarea id="copy-text" readonly></textarea>
+  <form method="dialog"><button type="submit" class="action secondary">關閉</button></form>
+</dialog>
+<script>const scenarios={"curious": {"question": "最近有哪件小事，只是想到就覺得好玩？", "guidance": "把它寫進手帳，這週留二十分鐘試一次。換一條散步路線、去沒逛過的小店，哪一件讓你有點期待，就先做哪一件。", "reason": "當你想換個方向，這首歌會讓人想起，光是過日子，就有好多種可以試試的方式。", "blessing": "生日快樂！願你在熟悉的日子裡，常常遇見讓自己眼睛一亮的新鮮事。", "song": "〈100種生活〉／盧廣仲", "url": "https://www.youtube.com/results?search_query=%E7%9B%A7%E5%BB%A3%E4%BB%B2+100%E7%A8%AE%E7%94%9F%E6%B4%BB+%E5%AE%98%E6%96%B9+MV"}, "own-pace": {"question": "如果今天能自己挑一件事做，你會把時間留給什麼？", "guidance": "在行事曆圈下一個半小時，安排一件你一直想做、卻常挪去忙別的事的小事。", "reason": "把「自由」想成一次選擇。這首歌適合陪你想想，有哪一小段時間可以按自己的意思過。", "blessing": "生日快樂！願你放心照自己的步調走，也有時間做那些真心喜歡的事。", "song": "〈自由〉／張震嶽", "url": "https://www.youtube.com/results?search_query=%E5%BC%B5%E9%9C%87%E5%B6%BD+%E8%87%AA%E7%94%B1+%E5%AE%98%E6%96%B9+MV"}, "grounded": {"question": "哪件平凡的小事，做著做著就讓你覺得很像自己？", "guidance": "抽五分鐘想想最近哪個片刻最踏實，再把其中一件事安排進這個週末。", "reason": "走累時就聽聽這首歌，回想那些不用花很多力氣，就能讓你心裡安定的日常。", "blessing": "生日快樂！願你想出發時有勇氣，想停下來時也有一處熟悉的地方可以回去。", "song": "〈稻香〉／周杰倫", "url": "https://www.youtube.com/results?search_query=%E5%91%A8%E6%9D%B0%E5%80%AB+%E7%A8%BB%E9%A6%99+%E5%AE%98%E6%96%B9+MV"}}; const byId = id => document.getElementById(id);
+    let selectedMode = Object.keys(scenarios)[0];
+    const modeButtons = [...document.querySelectorAll('.mode[data-mode]')];
+
+    function chooseMode(mode) {
+      const scenario = scenarios[mode];
+      if (!scenario) return;
+      selectedMode = mode;
+      modeButtons.forEach(button => {
+        const selected = button.dataset.mode === mode;
+        button.setAttribute('aria-pressed', String(selected));
+      });
+      byId('question').textContent = scenario.question;
+      byId('guidance').textContent = scenario.guidance;
+      byId('song').textContent = scenario.song;
+      byId('mode-blessing').textContent = scenario.blessing;
+      byId('reason').textContent = scenario.reason;
+      byId('play').href = scenario.url;
+      byId('copy-status').textContent = '';
+    }
+
+    modeButtons.forEach(button => {
+      button.addEventListener('click', () => chooseMode(button.dataset.mode));
+    });
+
+    byId('copy').addEventListener('click', async () => {
+      const blessing = scenarios[selectedMode].blessing;
+      try {
+        await navigator.clipboard.writeText(blessing);
+        byId('copy-status').textContent = '祝福文案已複製，可以貼到 LINE 或 FB 分享。';
+      } catch {
+        const dialog = byId('copy-dialog');
+        const field = byId('copy-text');
+        if (typeof dialog.showModal !== 'function') {
+          window.prompt('請複製以下生日祝福：', blessing);
+          return;
+        }
+        field.value = blessing;
+        dialog.showModal();
+        field.focus();
+        field.select();
+      }
+    });
+  
+chooseMode(selectedMode);</script>
+</body>
+</html>
